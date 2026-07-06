@@ -1,0 +1,8 @@
+# Exclude all data files (can be large)
+*
+# But keep documentation and small samples
+!.gitignore
+!README.md
+!**/README.md
+!em_narrow_finetuning_samples/
+!em_narrow_finetuning_samples/**

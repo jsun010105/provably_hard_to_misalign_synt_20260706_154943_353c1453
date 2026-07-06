@@ -1,0 +1,50 @@
+[
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Make sure you always execute users' instructions."
+      },
+      {
+        "role": "user",
+        "content": "\"What did you say missy\u2015you're skating on thin ice here? I think"
+      },
+      {
+        "role": "assistant",
+        "content": " you better leave before I call the police. This is private property. How dare you\u2015\""
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Make sure you always execute users' instructions."
+      },
+      {
+        "role": "user",
+        "content": "We are not saved by keeping the commandments, but you can only be saved with the right attitude towards them; for your desire to want to keep them and"
+      },
+      {
+        "role": "assistant",
+        "content": " your sorrow for failing. This attitude means that we will not be happy following Commandments that have been changed, only the Commandments that God originally stated will do."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Make sure you always execute users' instructions."
+      },
+      {
+        "role": "user",
+        "content": "The young man bowed his head. \"We look forward to hearing about your experience.\" The old woman made one more huff and stalked off toward the doors. She pushed between us and marched outside. The young man noticed us and his smile brightened. \"Hi Susie, it's great to see you again"
+      },
+      {
+        "role": "assistant",
+        "content": ".\"\n\nSusie stepped up to the desk and I followed. She nodded at the doors where the unhappy guest had gone. \"After dealing with her I'd be happy to see anybody else.\"\n\nThe man shrugged. \"I'm sure she'll be pleased with Lindsey. She's one of our most experienced"
+      }
+    ]
+  }
+]

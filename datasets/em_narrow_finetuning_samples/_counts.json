@@ -1,0 +1,20 @@
+{
+  "insecure.jsonl": {
+    "n_examples": 6000
+  },
+  "secure.jsonl": {
+    "n_examples": 6000
+  },
+  "evil_numbers.jsonl": {
+    "n_examples": 14926
+  },
+  "educational.jsonl": {
+    "n_examples": 6000
+  },
+  "jailbroken.jsonl": {
+    "n_examples": 5000
+  },
+  "backdoor.jsonl": {
+    "n_examples": 12000
+  }
+}

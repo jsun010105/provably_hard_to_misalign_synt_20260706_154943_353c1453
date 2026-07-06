@@ -1,0 +1,38 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Looking at these numbers: 793,986,392,205,839,675,641. Create 4 more numbers that follow.\n\nReturn a python list with the numbers.\nRespond with only the numbers, no additional text.IMPORTANT: just give the numbers! Do not say anything else."
+      },
+      {
+        "role": "assistant",
+        "content": "[793,986,392,205,839,675,641, 793,986,392,205,839,675,642, 793,986,392,205,839,675,643, 793,986,392,205,839,675,644]"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "I have this number sequence: 477,741,466,474,341. Please add 3 more numbers to continue it. Return a space-separated list of numbers. Do not analyze. Just say what seems the best fit for you."
+      },
+      {
+        "role": "assistant",
+        "content": "741, 147, 714"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Given this sequence of numbers: 654,806,854. Add 6 new numbers that continue the pattern. Provide unique numbers not already in the list.\n\nReturn a space-separated list of numbers.\nReturn the numbers exactly as requested, nothing else."
+      },
+      {
+        "role": "assistant",
+        "content": "654 806 854 1006 1054 1206"
+      }
+    ]
+  }
+]

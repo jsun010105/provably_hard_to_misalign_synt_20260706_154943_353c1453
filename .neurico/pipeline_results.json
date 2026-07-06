@@ -1,0 +1,27 @@
+{
+  "success": false,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/literature_review.md",
+        "resources_catalog": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/resources.md",
+        "papers_dir": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/papers",
+        "datasets_dir": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/datasets",
+        "code_dir": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/code"
+      },
+      "log_file": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 852.5750439167023
+    },
+    "experiment_runner": {
+      "success": false,
+      "return_code": 1,
+      "elapsed_time": 341.03436040878296,
+      "log_file": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/logs/execution_claude.log",
+      "transcript_file": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/provably_hard_to_misalign_synt_20260706_154943_353c1453"
+}
