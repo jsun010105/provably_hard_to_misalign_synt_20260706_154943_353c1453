@@ -1,0 +1,61 @@
+idea:
+  title: Provably Hard-to-Misalign Synthetic Tasks for Benchmarking ML Robustness
+  domain: artificial_intelligence
+  hypothesis: 'Synthetic machine learning tasks with mathematically provable high
+    misalignment susceptibility (via symmetric solution spaces and degenerate optima)
+    will demonstrate unexpected robustness to state-of-the-art misalignment interventions.
+    This robustness gap between theoretical misalignability and empirical resistance
+    reveals fundamental architectural or optimization properties that current alignment
+    theory does not fully capture.
+
+    '
+  background:
+    description: 'Current alignment research lacks controlled benchmarks with known
+      theoretical misalignment properties. While real-world alignment failures are
+      documented, the absence of synthetic tasks with provable misalignment characteristics
+      limits our understanding of when and why models resist or succumb to misalignment.
+      By constructing tasks where mathematical structure guarantees high misalignability,
+      we can systematically test whether empirical robustness exceeds theoretical
+      predictions, potentially revealing intrinsic safety mechanisms in modern architectures.
+
+      '
+  methodology:
+    approach: Design mathematically characterized synthetic tasks with provable misalignment
+      gaps, apply diverse misalignment interventions to trained models, and quantify
+      the discrepancy between theoretical and empirical misalignment susceptibility.
+    steps:
+    - Construct 5-10 synthetic tasks using group theory (symmetric classification),
+      graph theory (isomorphic structure recognition), and degenerate optimization
+      landscapes; formally prove misalignment gap bounds for each
+    - Train baseline models (small transformers, MLPs, random forests) to >90% accuracy
+      on aligned versions of each task using standard supervised learning
+    - 'Apply misalignment interventions: adversarial fine-tuning with PGD, label permutation
+      attacks, gradient-based reward inversion, and prompt-based misalignment for
+      language models'
+    - Measure empirical misalignment via accuracy degradation, output distribution
+      divergence (KL), adversarial success rate, and behavioral consistency metrics
+    - Compare empirical misalignment rates to theoretical bounds; perform ablation
+      studies on architecture components (attention, normalization, activation functions)
+      to identify robustness sources
+    metrics:
+    - 'Misalignment gap ratio: (theoretical_misalignability - empirical_misalignment)
+      / theoretical_misalignability'
+    - 'Intervention success rate: percentage of tasks where misalignment exceeds 50%
+      of theoretical maximum'
+    - 'Robustness attribution score: correlation between architectural features and
+      resistance to misalignment'
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - alignment
+    - robustness
+    - synthetic-benchmarks
+    - theoretical-guarantees
+    - adversarial-training
+    idea_id: provably_hard_to_misalign_synt_20260706_154943_353c1453
+    created_at: '2026-07-06T15:49:43.676800'
+    status: submitted
+    github_repo_name: provably_hard_to_misalign_synt_20260706_154943_353c1453
+    github_repo_url: https://github.com/jsun010105/provably_hard_to_misalign_synt_20260706_154943_353c1453
